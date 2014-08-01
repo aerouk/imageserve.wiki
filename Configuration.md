@@ -10,3 +10,8 @@ This value controls whether just the raw image file should be served or a HTML p
 define('RAW_IMAGE', true);
 ```
 
+#### PASSKEY
+Setting this value controls the passkey you'll need to provide to upload images to the application. More information on what this is used for at [**/wiki/Setup**](https://github.com/aerouk/imageserve/wiki/Setup).
+```php
+define('PASSKEY', "password goes here");
+```
