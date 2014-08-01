@@ -10,6 +10,12 @@ This value controls whether just the raw image file should be served or a HTML p
 define('RAW_IMAGE', true);
 ```
 
+#### RAW_IMAGE_LINK
+Changing this value will control whether the script returns a link to the raw image or the viewer page when an image is uploaded. E.G. If set to true, you'll receive the URL with `/images/png/dInD3.png` on the end, rather than just the hash.
+```php
+define('RAW_IMAGE_LINK', true);
+```
+
 #### PASSKEY
 Setting this value controls the passkey you'll need to provide to upload images to the application. More information on what this is used for at [**/wiki/Setup**](https://github.com/aerouk/imageserve/wiki/Setup).
 ```php
