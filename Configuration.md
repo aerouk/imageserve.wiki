@@ -15,3 +15,9 @@ Setting this value controls the passkey you'll need to provide to upload images 
 ```php
 define('PASSKEY', "password goes here");
 ```
+
+#### APP_NAME
+This value will set the prefix of the `<title>` element on HTML-view pages.
+```php
+define('APP_NAME', "application name");
+```
