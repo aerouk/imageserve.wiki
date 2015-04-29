@@ -5,3 +5,10 @@ Below is an example of how ShareX should be configured to work with imageserve. 
 
 **Regex from response**: `[^,]*$`  
 **URL**: `http://your.domain/$1$`
+
+## setting up on the server
+1. Drag contents of downloaded zip file into your preferred directory.
+2. Set up config file according to your preferences.
+3. Set write permissions for your web server user (or just 777 if you're really lazy) **recursively**.
+
+If you have problems with this, consult Google.
