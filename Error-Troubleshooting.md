@@ -9,3 +9,10 @@ Error when uploading image. Check web server upload settings.
 
 ### e-500x
 Unable to move image file from temp directory to web directory. Ensure `images/` directory is writable ***recursively***.
+
+### Image uploads but URL does not work
+Normally means the web server isn't able to rewrite the URL correctly. In apache and nginx, check rewrite mod is enabled correctly. In IIS, refer [**here**](https://github.com/aerouk/imageserve/wiki/IIS-Issues).
+
+---
+
+If an error has not been covered here, please create an issue.
