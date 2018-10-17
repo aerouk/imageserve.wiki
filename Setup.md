@@ -9,6 +9,6 @@ Below is an example of how ShareX should be configured to work with imageserve. 
 ## setting up on the server
 1. Drag contents of downloaded zip file into your preferred directory.
 2. Setup config file according to your preferences.
-3. Set write permissions in the directory **/public/images** for your web server user (or just 777 if you're really lazy) **recursively**.
+3. Set write permissions in the directory **/public/images** for your web server user **recursively**.
 
 If you have problems with this, consult Google.
