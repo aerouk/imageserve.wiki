@@ -2,7 +2,13 @@
 Incorrect password. Ensure the password in `config.php` has been passed correctly as an argument.
 
 ### e-415
-File is not a valid format or there is no file uploaded at all. Check ShareX settings and/or type of file being uploaded.
+File is not a valid format or there is no file uploaded at all. Check ShareX settings and/or type of file being uploaded. Users have also encountered this error when the web server is not configured to accept large files.
+
+Inside `php.ini`, the following options can be changed to up this limit. The example sets the max file size to `128M`.  
+```ini
+upload_max_filesize = 128M
+post_max_size = 128M
+```
 
 ### e-500
 Error when uploading image. Check web server upload settings.
