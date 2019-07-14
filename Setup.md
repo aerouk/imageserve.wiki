@@ -1,14 +1,14 @@
-# setup
-Below is an example of how ShareX should be configured to work with imageserve. Obviously, you'll need to change the 'password' POST field to whatever you set it to in your `config.php` file, and also the URL at which imageserve is hosted. In my example, it's set to `http://imageserve/`.
+## setup on your webserver
+1. Drag contents of downloaded .zip archive into your preferred directory.
+2. Fill in/edit values of `config.php` file.
+3. Set write permissions in the directory **/public/images** for your web server user **recursively**.
 
-![sharex diagram](http://iaero.me/i/MuPxA)
+If you have problems with setting up your web server, please avoid creating a new issue and look through the closed issues first - there is likely someone who has already had the same issue!
+
+# ShareX setup
+Below is an example of how the ShareX custom uploader should be configured to work correctly with imageserve. The fields should be replaced with the corresponding values in your `config.php` file.
+
+![sharex diagram 1](https://iaero.me/i/xAQ5f) ![sharex diagram 2](https://iaero.me/i/GpTLD)
 
 **Regex from response**: `[^,]*$`  
 **URL**: `http://your.domain/$regex:1$`
-
-## setting up on the server
-1. Drag contents of downloaded zip file into your preferred directory.
-2. Setup config file according to your preferences.
-3. Set write permissions in the directory **/public/images** for your web server user **recursively**.
-
-If you have problems with this, consult Google.
