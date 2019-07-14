@@ -8,7 +8,7 @@ If you have problems with setting up your web server, please avoid creating a ne
 # ShareX setup
 Below is an example of how the ShareX custom uploader should be configured to work correctly with imageserve. The fields should be replaced with the corresponding values in your `config.php` file.
 
-![sharex diagram 1](https://iaero.me/i/tLrAZ)
+![sharex diagram 1](https://iaero.me/i/pC2ES)
 
 **Regex from response**: `[^,]*$`  
 **URL**: `http://your.domain/$regex:1$`
